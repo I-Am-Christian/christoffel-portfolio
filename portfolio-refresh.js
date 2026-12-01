@@ -44,3 +44,23 @@ if("IntersectionObserver" in window&&nav){
  },{rootMargin:"-35% 0px -55% 0px"});
  sections.forEach(s=>active.observe(s));
 }
+
+
+// Header follows reading direction without flickering on small scroll changes.
+(() => {
+ const header=document.querySelector(".site-header");
+ if(!header)return;
+ let previous=window.scrollY,scheduled=false;
+ const update=()=>{
+  const now=window.scrollY,delta=now-previous;
+  const expanded=header.querySelector(".nav.open");
+  if(now<90 || expanded){header.classList.remove("header-hidden")}
+  else if(delta>5){header.classList.add("header-hidden")}
+  else if(delta< -5){header.classList.remove("header-hidden")}
+  header.classList.toggle("header-scrolled",now>20);
+  previous=now;scheduled=false;
+ };
+ window.addEventListener("scroll",()=>{if(!scheduled){requestAnimationFrame(update);scheduled=true}},{passive:true});
+ header.addEventListener("focusin",()=>header.classList.remove("header-hidden"));
+ document.querySelector(".menu-toggle")?.addEventListener("click",()=>header.classList.remove("header-hidden"));
+})();
