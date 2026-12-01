@@ -1,305 +1,213 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Christoffel du Toit — Software Engineer, Content Creator and 3D Artist.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f6f3">
+  <meta name="description" content="Christoffel du Toit is a South African English tutor and software developer, creating personalised CEFR-aligned lessons, language-learning tools and digital experiences.">
   <meta name="author" content="Christoffel du Toit">
-  <title>Christoffel du Toit | Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Christoffel du Toit | English Tutor & Developer">
+  <meta property="og:description" content="Helping people communicate with confidence. Personalised English lessons, creative learning and purposeful technology.">
+  <meta property="og:image" content="https://i-am-christian.github.io/christoffel-portfolio/assets/profile.jpg">
+  <link rel="canonical" href="https://i-am-christian.github.io/christoffel-portfolio/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="portfolio-refresh.css?v=20261201">
+  <title>Christoffel du Toit | English Tutor, Developer & Creator</title>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Christoffel du Toit home">
-      <img src="assets/profile.jpg" alt="Christoffel du Toit" class="brand-photo">
-      <span>Christoffel du Toit</span>
+    <a class="brand" href="#home" aria-label="Christoffel du Toit, homepage">
+      <img class="brand-photo" src="assets/profile.jpg" alt="" width="42" height="42">
+      <span>Christoffel du Toit<small>ENGLISH TUTOR · DEVELOPER</small></span>
     </a>
-
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#home">Home</a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="primary-nav" aria-label="Main navigation">
       <a href="#about">About</a>
-      <a class="temporarily-hidden" href="projects.html">IT</a>
-      <a href="#content">Content Creation</a>
-      <a class="temporarily-hidden" href="modeling.html">3D Modeling</a>
-      <a href="#socials">Contact</a>
+      <a href="#tutoring">Tutoring</a>
+      <a href="#approach">My approach</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="nav-cta">Get in touch ↗</a>
     </nav>
   </header>
 
-  <main id="home">
-    <section class="hero section">
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow">Software Engineer · Content Creator · 3D Artist</p>
-        <h1>Christoffel<br><span>du Toit.</span></h1>
-        <p class="lead">
-          I build digital experiences, create engaging content, and bring ideas to life
-          through video, 3D and technology.
-        </p>
+        <p class="eyebrow">Hi, I'm Christoffel · Based in South Africa</p>
+        <h1 id="hero-title">Teaching language.<br><em>Building possibilities.</em></h1>
+        <p class="hero-lead">I'm an English tutor, software developer and digital creator. I help learners find their voice with patient, personalised lessons — and build technology that makes learning more human.</p>
         <div class="hero-actions">
-          <a class="button button-light" href="#socials">Get in touch</a>
+          <a class="button button-primary" href="https://preply.com/en/tutor/8730375" target="_blank" rel="noopener noreferrer">Explore my English lessons ↗</a>
+          <a class="button button-outline" href="#work">Discover my projects ↓</a>
+        </div>
+        <div class="hero-proof" aria-label="Teaching highlights">
+          <span>✓ Preply Professional Tutor</span>
+          <span>✓ Beginner to advanced</span>
+          <span>✓ CEFR-guided learning</span>
         </div>
       </div>
-
-      <div class="hero-photo-wrap">
-        <img src="assets/profile.jpg" alt="Christoffel du Toit portrait" class="hero-photo">
+      <div class="hero-visual">
+        <div class="hero-halo" aria-hidden="true"></div>
+        <div class="portrait-shell"><img src="assets/profile.jpg" alt="Portrait of Christoffel du Toit" width="380" height="435" fetchpriority="high"></div>
+        <div class="floating-note note-top"><span class="note-label">What I believe</span>Confidence grows through conversation ✦</div>
+        <div class="floating-note note-bottom"><span class="note-label">My classroom</span>Curiosity welcome. Mistakes encouraged. ✎</div>
       </div>
     </section>
 
-    <section class="section cv-section" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">01 · About</p>
-        <h2>About me</h2>
+    <div class="stat-strip">
+      <div class="stats-inner">
+        <div class="stat-item"><strong>A1–C1+</strong><span>Levels and learning goals supported</span></div>
+        <div class="stat-item"><strong>1:1</strong><span>Personalised English teaching</span></div>
+        <div class="stat-item"><strong>12-unit</strong><span>Structured course programmes</span></div>
+        <div class="stat-item"><strong>700k+</strong><span>YouTube views on my creative work*</span></div>
       </div>
-      <div class="about-grid">
-        <p>
-          Junior Software Engineer with experience in Azure Cloud, web development,
-          website hosting and Java. I have built and deployed web apps and worked with
-          HTML, CSS, JavaScript and SQL.
-        </p>
-        <p>
-          I enjoy experimenting with artificial intelligence and have built my own AI
-          assistant while exploring locally run AI, different AI models, and how they
-          work behind the scenes. This has given me a growing understanding of AI
-          systems and the technology that powers them.
-        </p>
-        <p>
-          I can also create and manage SQL databases using SQL Server Management Studio
-          (SSMS), with learning experience in technical assistance and project management.
-          I enjoy solving technical problems, learning new tools, and turning ideas into
-          practical digital solutions.
-        </p>
-        <p>
-          I see myself as a jack of all trades. I want to be able to do a bit of
-          everything, explore different areas of technology and creativity, and then
-          master the skills that I connect with most along the way.
-        </p>
-        <p>
-          Outside of software development, I run a YouTube channel with more than
-          700,000 views, edit and record my own videos, create digital content using
-          DaVinci Resolve, CapCut and Blender, and have created mods for games. I have
-          a genuine love for the digital world and enjoy exploring what technology can do.
-        </p>
+    </div>
+
+    <section class="section intro-section" id="about">
+      <div>
+        <span class="section-kicker">01 / A little about me</span>
+        <h2>Equal parts teacher, maker & lifelong learner.</h2>
+      </div>
+      <div class="bio-text">
+        <p class="large-statement">I'm interested in what happens when technology, creativity and genuine human connection come together.</p>
+        <p>My work spans private English tutoring, software engineering, website development and content creation. I enjoy helping students turn hesitant sentences into confident conversations just as much as I enjoy bringing a new digital product to life.</p>
+        <p>As an English tutor, I work with learners across a broad range of abilities, ages and professional backgrounds. I've designed personalised lessons for everyday communication, pronunciation, listening, English examinations, workplace confidence and advanced conversations. I also create structured, progressive course materials rather than relying on one lesson format for everyone.</p>
+        <p>Beyond the classroom, I'm studying software engineering at CTU Training Solutions, building web-based tools and exploring practical AI. My portfolio also includes website work, video editing, game-related projects and creative production.</p>
+        <div class="inline-actions"><a class="button button-outline" href="#experience">See my experience ↓</a></div>
       </div>
     </section>
+
+    <div class="alt-area">
+      <section class="section" id="tutoring">
+        <div class="section-head">
+          <div><span class="section-kicker">02 / English tutoring</span><h2>English for real life.</h2></div>
+          <p>Every learner has a different reason to study. I build lessons around the situations, conversations and goals that matter to them.</p>
+        </div>
+        <div class="teaching-grid">
+          <article class="service-card"><div class="service-icon" aria-hidden="true">💬</div><h3>Confidence & conversation</h3><p>Guided conversations, spontaneous speaking, storytelling and practical role-plays to help ideas flow more naturally.</p><span class="service-tag">Everyday fluency · A1–C1+</span></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">📊</div><h3>Business & professional English</h3><p>Presentations, meetings, emails and workplace communication tailored to roles in technology, engineering, HR, supply chains, finance and other fields.</p><span class="service-tag">Workplace communication</span></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">🔊</div><h3>Pronunciation & listening</h3><p>Sound recognition, phonics, minimal pairs, natural-speed listening and patient practice from foundational sounds upward.</p><span class="service-tag">Beginner-friendly</span></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">📝</div><h3>Grammar, writing & reading</h3><p>Clear language explanations, reading exercises, vocabulary development and targeted feedback to reinforce accuracy and expression.</p><span class="service-tag">Skills-based practice</span></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">🎯</div><h3>Exam & academic preparation</h3><p>Individualised preparation for goals such as IELTS, OET, academic writing and school English, shaped around the relevant skills.</p><span class="service-tag">Goal-led learning</span></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">🧩</div><h3>Structured personalised courses</h3><p>Multi-unit learning plans, CEFR objectives, interactive exercises, translations where useful, homework and answer keys.</p><span class="service-tag">Progressive learning paths</span></article>
+        </div>
+        <div class="feature-band">
+          <div><span class="section-kicker" style="color:#d7c7ee">Learning should feel personal</span><h3>Your goals, your pace, your progress.</h3><p>Whether you're starting with the alphabet, preparing for a presentation or developing C1-level fluency, lessons should help you understand what you're improving and why.</p></div>
+          <a class="button" href="https://preply.com/en/tutor/8730375" target="_blank" rel="noopener noreferrer">See my Preply profile ↗</a>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" id="approach">
+      <div class="section-head"><div><span class="section-kicker">03 / How I teach</span><h2>Structure without the stress.</h2></div><p>Lessons have direction, but leave room for curiosity, natural conversation and the questions that make learning stick.</p></div>
+      <div class="approach-grid">
+        <article class="approach-card"><h3>Understand the learner</h3><p>We discuss your goals, interests, preferences and current abilities before deciding what to prioritise.</p></article>
+        <article class="approach-card"><h3>Build a useful plan</h3><p>I adapt lesson materials to your CEFR level, with purposeful vocabulary, examples and achievable goals.</p></article>
+        <article class="approach-card"><h3>Practise actively</h3><p>Conversations, role-plays, listening tasks, readings and games help turn knowledge into real communication.</p></article>
+        <article class="approach-card"><h3>Review & improve</h3><p>We identify recurring mistakes, revisit useful language and build on previous lessons with focused practice.</p></article>
+      </div>
+    </section>
+
+    <div class="alt-area">
+      <section class="section" id="work">
+        <div class="section-head"><div><span class="section-kicker">04 / Selected work</span><h2>Things I've built.</h2></div><p>Teaching is one side of my work. The other is creating digital products, websites and experiences that solve real problems.</p></div>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-motif" aria-hidden="true">◎</div><span class="project-category">Education technology · Ongoing project</span><h3>HelloEarth</h3>
+            <p>A tutor-focused teaching workspace exploring student records, progress tracking, calendars, lesson preparation and personalised learning workflows.</p>
+            <a class="project-link" href="https://helloearth.co.za" target="_blank" rel="noopener noreferrer">Explore HelloEarth ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-motif" aria-hidden="true">✦</div><span class="project-category">Private English lessons · Teaching</span><h3>Personalised English courses</h3>
+            <p>Developing CEFR-aligned lessons and structured twelve-unit programmes for everyday fluency, professional English, listening, pronunciation and individual learning needs.</p>
+            <a class="project-link" href="https://preply.com/en/tutor/8730375" target="_blank" rel="noopener noreferrer">See tutoring profile ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-motif" aria-hidden="true">⌘</div><span class="project-category">Website development · Software</span><h3>Websites & applications</h3>
+            <p>Responsive sites and practical applications using HTML, CSS, JavaScript, SQL and web hosting, alongside experience with WordPress, Elementor and Wix.</p>
+            <a class="project-link" href="https://github.com/I-Am-Christian" target="_blank" rel="noopener noreferrer">Browse my GitHub ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-motif" aria-hidden="true">☄</div><span class="project-category">Game development · Experimental</span><h3>IRONVOID: Total Extinction</h3>
+            <p>An evolving faction-based mech-and-creature strategy/action game experiment, exploring gameplay systems, missions, simulation and interface design.</p>
+            <a class="project-link" href="https://github.com/I-Am-Christian/MechSim" target="_blank" rel="noopener noreferrer">View development repository ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-motif" aria-hidden="true">◈</div><span class="project-category">Creative production · Video</span><h3>I Am Bacon</h3>
+            <p>Short-form and long-form video content, independently recorded, edited and produced. My channel has accumulated more than 700,000 views.*</p>
+            <a class="project-link" href="https://www.youtube.com/@HowdyIAmBacon" target="_blank" rel="noopener noreferrer">View my channel ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-motif" aria-hidden="true">✺</div><span class="project-category">Games · Creative technology</span><h3>Modding & 3D exploration</h3>
+            <p>Game modifications, Blender modelling and experimentation with interactive environments, digital assets and systems.</p>
+            <a class="project-link" href="mods.html">Explore game mods ↗</a>
+          </article>
+        </div>
+        <p style="font-size:12px;color:#8b8294;margin:16px 0 0">*Creative audience figures reflect previously reported totals, not a live counter.</p>
+      </section>
+    </div>
 
     <section class="section" id="skills">
-      <div class="section-heading">
-        <p class="eyebrow">02 · Technical profile</p>
-        <h2>Skills</h2>
-      </div>
-
-      <div class="skill-grid">
-        <article class="skill-card">
-          <h3>Software Development</h3>
-          <div class="tags">
-            <span>Java</span><span>Java Swing</span><span>Python</span>
-            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span>
-            <span>File Handling</span><span>Database Integration</span>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <h3>Web Development</h3>
-          <div class="tags">
-            <span>WordPress</span><span>Elementor</span><span>Wix</span>
-            <span>Responsive Design</span><span>Website Hosting</span>
-            <span>SSL Configuration</span><span>SEO</span>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <h3>Cloud & IT</h3>
-          <div class="tags">
-            <span>Microsoft Azure</span><span>GitHub</span>
-            <span>Network Support</span><span>Security</span>
-            <span>Computer Hardware</span><span>IT Customer Support</span>
-            <span>Office 365</span>
-          </div>
-          <a class="text-link temporarily-hidden" href="projects.html">View IT Projects →</a>
-        </article>
-
-        <article class="skill-card">
-          <h3>Digital & Content</h3>
-          <div class="tags">
-            <span>Google Analytics</span><span>SEO Optimisation</span>
-            <span>Content Creation</span><span>Video Editing</span>
-            <span>CapCut</span><span>DaVinci Resolve</span><span>Blender</span>
-          </div>
-        </article>
-      </div>
-
-    </section>
-
-    <section class="section" id="education">
-      <div class="section-heading">
-        <p class="eyebrow">03 · Education</p>
-        <h2>Education</h2>
-      </div>
-      <div class="education-grid">
-        <article><span>2025–2027</span><h3>Software Engineering Diploma</h3><p>CTU Training Solutions</p></article>
-        <article><span>2024–2025</span><h3>Programming Foundation</h3><p>CTU Training Solutions</p></article>
-        <article><span>2019–2023</span><h3>National Senior Certificate</h3><p>Hoërskool Garsfontein</p></article>
+      <div class="section-head"><div><span class="section-kicker">05 / Skills</span><h2>Cross-disciplinary by nature.</h2></div><p>My teaching experience informs how I build software — and my technical interests help me create richer learning materials.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><h3>Teaching & learning design</h3><p>Personalised instruction, needs analysis, learner engagement and progressive skill development.</p><div class="chips"><span>CEFR</span><span>Pronunciation</span><span>Business English</span><span>Listening</span><span>Grammar</span><span>Lesson planning</span><span>Feedback</span></div></article>
+        <article class="skill-card"><h3>Software & web</h3><p>Frontend development, databases, deployment and practical web applications.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Java</span><span>SQL</span><span>GitHub</span><span>Supabase</span></div></article>
+        <article class="skill-card"><h3>Creative & digital</h3><p>Content production, design, video workflows and technical experimentation.</p><div class="chips"><span>DaVinci Resolve</span><span>CapCut</span><span>Blender</span><span>SEO</span><span>Azure</span><span>Video editing</span><span>AI experimentation</span></div></article>
       </div>
     </section>
 
-    <section class="section" id="experience">
-      <div class="section-heading">
-        <p class="eyebrow">04 · Work Experience</p>
-        <h2>Work Experience</h2>
-      </div>
-
-      <div class="timeline">
-        <article class="timeline-item">
-          <div class="timeline-date">Aug 2025 — Present</div>
+    <div class="alt-area">
+      <section class="section" id="experience">
+        <div class="section-head"><div><span class="section-kicker">06 / Experience & credentials</span><h2>The work behind the work.</h2></div><p>Teaching, software, customer-facing work and digital production have all shaped the way I approach people and problems.</p></div>
+        <div class="career-grid">
           <div>
-            <h3>Website Developer</h3>
-            <p class="muted">Cloud Websites</p>
-            <p>Developed responsive websites using HTML, CSS, JavaScript, WordPress/Elementor and Wix; implemented SEO, advised on hosting and domains, and maintained websites for performance, security and functionality.</p>
+            <h3 style="font-size:22px;margin-bottom:18px">Professional experience</h3>
+            <div class="timeline">
+              <article class="timeline-row"><div class="date">Current</div><div><h3>Online English Tutor</h3><p class="role-org">Preply · Private tutoring</p><p>One-to-one English lessons for beginners through advanced learners, including conversation, pronunciation, listening, school support and profession-specific English. Build structured lesson plans, practice exercises and CEFR-based feedback.</p></div></article>
+              <article class="timeline-row"><div class="date">Aug 2025 – Present</div><div><h3>Website Developer</h3><p class="role-org">Cloud Websites</p><p>Responsive website development, content management, SEO, hosting and site maintenance.</p></div></article>
+              <article class="timeline-row"><div class="date">Jun 2024 – Present</div><div><h3>Video Editor</h3><p class="role-org">CTU Training Solutions</p><p>Promotional and short-form video production, editing and creative media support.</p></div></article>
+              <article class="timeline-row"><div class="date">Nov 2023 – Present</div><div><h3>Content Creator / Editor</h3><p class="role-org">YouTube · I Am Bacon</p><p>Independent recording, editing and publishing of creative video content.</p></div></article>
+              <article class="timeline-row"><div class="date">2024 – Early 2026</div><div><h3>Hospitality & customer service</h3><p class="role-org">BOSSA · Wingate Park Country Club</p><p>Customer-facing experience alongside studies, building practical communication and people skills.</p></div></article>
+            </div>
           </div>
-        </article>
-
-        <article class="timeline-item">
-          <div class="timeline-date">Jun 2024 — Present</div>
           <div>
-            <h3>Video Editor</h3>
-            <p class="muted">CTU Training Solutions</p>
-            <p>Edited long-form raw footage into short-form content and produced promotional videos for CTU Menlyn, covering campus events and professional activities.</p>
+            <h3 style="font-size:22px;margin-bottom:18px">Education & certification</h3>
+            <div class="qualifications">
+              <div class="qualification"><small>English teaching</small><strong>Verified Preply Professional Tutor certificate</strong><a href="https://preply.com/en/tutor/8730375" target="_blank" rel="noopener noreferrer">View my tutor profile ↗</a></div>
+              <div class="qualification"><small>2025–2027 · In progress</small><strong>Software Engineering Diploma · CTU Training Solutions</strong></div>
+              <div class="qualification"><small>2024–2025</small><strong>Programming Foundation · CTU Training Solutions</strong></div>
+              <div class="qualification"><small>2019–2023</small><strong>National Senior Certificate · Hoërskool Garsfontein</strong></div>
+              <div class="qualification"><small>Microsoft</small><strong>Azure Fundamentals (AZ-900)</strong><a href="https://learn.microsoft.com/api/credentials/share/en-us/Christoffel-Du-Toit/185D2961514ED23C?sharingId=1C449F1A21EDDDAF" target="_blank" rel="noopener noreferrer">Verify credential ↗</a></div>
+              <div class="qualification"><small>Pearson / Credly</small><strong>IT Specialist — HTML and CSS</strong><a href="https://www.credly.com/badges/b410ffcf-1b49-4c28-92aa-2b9ac9b29bd1" target="_blank" rel="noopener noreferrer">Verify credential ↗</a></div>
+              <div class="qualification"><small>Cisco Networking Academy</small><strong>Network Support and Security</strong><a href="https://www.credly.com/badges/ff7596db-5530-4189-93cf-8ae3a76f079f" target="_blank" rel="noopener noreferrer">Verify credential ↗</a></div>
+              <div class="qualification"><small>Cisco Networking Academy</small><strong>IT Customer Support Basics</strong><a href="https://www.credly.com/badges/2b78fbdc-df3c-4b6e-85b3-fe5ae7649b94" target="_blank" rel="noopener noreferrer">Verify credential ↗</a></div>
+              <div class="qualification"><small>Cisco Networking Academy</small><strong>Computer Hardware Basics</strong><a href="https://www.credly.com/badges/762dea53-5d3d-429e-b7e3-d5481331708d" target="_blank" rel="noopener noreferrer">Verify credential ↗</a></div>
+            </div>
           </div>
-        </article>
-
-        <article class="timeline-item">
-          <div class="timeline-date">Nov 2023 — Present</div>
-          <div>
-            <h3>Content Creator / Editor</h3>
-            <p class="muted">YouTube · I Am Bacon</p>
-            <p>Run a YouTube channel focused on short-form and long-form content, with more than 700,000 views. Record, edit and manage content independently.</p>
-          </div>
-        </article>
-
-        <article class="timeline-item">
-          <div class="timeline-date">Jan 2025 — Feb 2026</div>
-          <div>
-            <h3>Waiter</h3>
-            <p class="muted">Wingate Park Country Club</p>
-            <p>Balanced part-time work with full-time studies while supporting daily operations and building strong relationships with members and guests.</p>
-          </div>
-        </article>
-
-        <article class="timeline-item">
-          <div class="timeline-date">Jan 2024 — Dec 2024</div>
-          <div>
-            <h3>Waiter</h3>
-            <p class="muted">BOSSA — Silver Lakes + Castlewalk</p>
-            <p>Helped open the Silver Lakes branch after training at Castle Walk and supported daily operations during late shifts.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="certifications">
-      <div class="subsection">
-        <div class="section-heading">
-          <p class="eyebrow">05 · Certifications</p>
-          <h2>Certifications</h2>
-          <p>Verified qualifications and badges from my CV.</p>
         </div>
-        <div class="cert-grid">
-          <a class="cert-card" target="_blank" rel="noopener" href="https://learn.microsoft.com/api/credentials/share/en-us/Christoffel-Du-Toit/185D2961514ED23C?sharingId=1C449F1A21EDDDAF">
-            <span class="cert-type">Microsoft</span>
-            <h4>Azure Fundamentals (AZ-900)</h4>
-            <span class="cert-link">Verify ↗</span>
-          </a>
-          <a class="cert-card" target="_blank" rel="noopener" href="https://www.credly.com/badges/b410ffcf-1b49-4c28-92aa-2b9ac9b29bd1">
-            <span class="cert-type">Pearson</span>
-            <h4>IT Specialist — HTML and CSS</h4>
-            <span class="cert-link">Verify ↗</span>
-          </a>
-          <a class="cert-card" target="_blank" rel="noopener" href="https://www.credly.com/badges/ff7596db-5530-4189-93cf-8ae3a76f079f">
-            <span class="cert-type">Cisco Networking Academy</span>
-            <h4>Network Support and Security</h4>
-            <span class="cert-link">Verify ↗</span>
-          </a>
-          <a class="cert-card" target="_blank" rel="noopener" href="https://www.credly.com/badges/2b78fbdc-df3c-4b6e-85b3-fe5ae7649b94">
-            <span class="cert-type">Cisco Networking Academy</span>
-            <h4>IT Customer Support Basics</h4>
-            <span class="cert-link">Verify ↗</span>
-          </a>
-          <a class="cert-card" target="_blank" rel="noopener" href="https://www.credly.com/badges/762dea53-5d3d-429e-b7e3-d5481331708d">
-            <span class="cert-type">Cisco Networking Academy</span>
-            <h4>Computer Hardware Basics</h4>
-            <span class="cert-link">Verify ↗</span>
-          </a>
-        </div>
-      </div>
+      </section>
+    </div>
+
+    <section class="section creative-wrap" id="creative">
+      <div><span class="section-kicker">07 / Beyond the lesson</span><h2>Still curious.<br>Still creating.</h2><p>Whether I'm planning an English lesson, editing a video or building a new tool, I'm motivated by the same thing: turning ideas into something useful, memorable and fun.</p><div class="inline-actions"><a class="button button-outline" href="https://www.youtube.com/@HowdyIAmBacon" target="_blank" rel="noopener noreferrer">My YouTube channel ↗</a><a class="button button-outline" href="https://github.com/I-Am-Christian" target="_blank" rel="noopener noreferrer">GitHub projects ↗</a></div></div>
+      <a href="https://www.youtube.com/@HowdyIAmBacon" target="_blank" rel="noopener noreferrer" aria-label="Explore the I Am Bacon YouTube channel"><img class="creative-image" src="assets/content-creator.jpg" alt="Preview of I Am Bacon YouTube content" loading="lazy" width="650"></a>
     </section>
 
-    <section class="portfolio-preview section" id="content">
-      <div class="section-heading">
-        <p class="eyebrow">06 · Selected work</p>
-        <h2>Content Creator</h2>
-      </div>
-      <div class="stats content-stats">
-        <div class="stat"><strong>700,000+</strong><span>YouTube views</span></div>
-        <div class="stat"><strong>5,400</strong><span>Watch hours</span></div>
-      </div>
-      <div class="featured-video">
-        <a class="video-frame video-link channel-image" href="https://www.youtube.com/@HowdyIAmBacon" target="_blank" rel="noopener" aria-label="Visit the I Am Bacon YouTube channel">
-          <img src="assets/content-creator.jpg" alt="I Am Bacon YouTube channel" loading="lazy">
-          <span class="watch-badge">Visit my channel ↗</span>
-        </a>
-        <div class="video-info">
-          <span class="video-label">Content Creator</span>
-          <h3>I Am Bacon</h3>
-          <p>Short-form and long-form content, recorded and edited by Christoffel du Toit.</p>
-          <a class="text-link" href="https://www.youtube.com/@HowdyIAmBacon" target="_blank" rel="noopener">Visit my channel ↗</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section projects-overview temporarily-hidden" id="projects" aria-hidden="true">
-      <div class="section-heading">
-        <p class="eyebrow">07 · Projects</p>
-        <h2>Projects</h2>
-      </div>
-      <div class="page-link-grid">
-        <a class="teaser temporarily-hidden" href="projects.html">
-          <h2>IT Projects</h2><p>Software, web development and cloud projects.</p><b>Explore IT projects →</b>
-        </a>
-        <a class="teaser temporarily-hidden" href="modeling.html">
-          <h2>3D Modeling</h2><p>Blender models, scenes and renders.</p><b>Explore 3D work →</b>
-        </a>
-        <a class="teaser temporarily-hidden" href="mods.html">
-          <h2>Game Mods</h2><p>Game modifications and workshop projects I've created.</p><b>Explore game mods →</b>
-        </a>
-        <a class="teaser temporarily-hidden" href="commercials.html">
-          <h2>Commercial Videos</h2><p>Promotional and commercial video projects I've edited.</p><b>View commercial work →</b>
-        </a>
-      </div>
-    </section>
-
-    <section class="section" id="socials">
-      <div class="section-heading">
-        <p class="eyebrow">08 · Connect</p>
-        <h2>Socials</h2>
-      </div>
-      <div class="social-grid">
-        <a href="https://github.com/I-Am-Christian" target="_blank" rel="noopener"><span>GitHub</span><b>@I-Am-Christian ↗</b></a>
-        <a href="https://youtube.com/@howdyiambacon" target="_blank" rel="noopener"><span>YouTube</span><b>@howdyiambacon ↗</b></a>
-        <a href="https://www.instagram.com/howdyiambacon/" target="_blank" rel="noopener"><span>Instagram</span><b>@howdyiambacon ↗</b></a>
-        <a href="https://www.tiktok.com/@howdyiambacon" target="_blank" rel="noopener"><span>TikTok</span><b>@howdyiambacon ↗</b></a>
-        <a href="https://www.linkedin.com/in/christian-du-toit/" target="_blank" rel="noopener"><span>LinkedIn</span><b>Christoffel du Toit ↗</b></a>
+    <section class="contact-area" id="contact">
+      <div class="section contact-inner">
+        <div><span class="section-kicker">08 / Let's connect</span><h2>Have a goal in mind? Let's make it happen.</h2><p>Looking for patient, personalised English lessons or interested in collaborating on a digital project? I'd love to hear from you.</p></div>
+        <div class="contact-actions"><a class="button button-primary" href="https://preply.com/en/tutor/8730375" target="_blank" rel="noopener noreferrer">Book a lesson ↗</a><a class="button button-outline" href="mailto:cfdutoit05@gmail.com">Email me ↗</a></div>
       </div>
     </section>
   </main>
-
   <footer class="footer">
-    <div><strong>Christoffel du Toit</strong><span>Software Engineer · Content Creator · 3D Artist</span></div>
-    <a href="mailto:cfdutoit05@gmail.com">cfdutoit05@gmail.com</a>
+    <div><strong>© <span id="year">2026</span> Christoffel du Toit</strong><br><span>English Tutor · Software Developer · Creator</span></div>
+    <div class="footer-links"><a href="https://preply.com/en/tutor/8730375" target="_blank" rel="noopener noreferrer">Preply</a><a href="https://github.com/I-Am-Christian" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/christian-du-toit/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/howdyiambacon/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="#home">Back to top ↑</a></div>
   </footer>
-
-  <script src="script.js"></script>
+  <script src="portfolio-refresh.js?v=20261201" defer></script>
 </body>
 </html>
