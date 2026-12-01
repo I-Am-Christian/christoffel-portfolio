@@ -157,3 +157,13 @@ p{margin-top:0}
 @media(max-width:800px){.preply-sticky{margin:25px 0 0 10px}}
 @media(max-width:600px){.preply-sticky{margin:25px auto 0;width:min(100% - 12px,340px);transform:rotate(-1deg)}.preply-sticky:hover{transform:rotate(0deg)}}
 @media(prefers-reduced-motion:reduce){.preply-sticky{transition:none}}
+
+
+/* Compact language switcher that stays visible on desktop and mobile. */
+.language-picker{margin-left:auto;display:flex;align-items:center;gap:7px;flex:none}
+.language-picker label{font-size:11px;font-weight:800;color:#72647d;text-transform:uppercase;letter-spacing:.08em}
+.language-picker select{max-width:160px;border:1px solid #d9cce5;background:#fffaf5;color:#3d3450;border-radius:11px;padding:9px 12px;font:700 12px "DM Sans",sans-serif;outline-offset:3px;cursor:pointer}
+.language-picker select:focus-visible{outline:2px solid #7256a9}
+@media(max-width:1100px){.language-picker label{display:none}.language-picker select{max-width:126px}}
+@media(max-width:800px){.language-picker{margin-left:auto}.language-picker select{max-width:138px}}
+@media(max-width:390px){.language-picker select{max-width:108px;padding:9px 7px;font-size:11px}.brand span{font-size:12px}.brand-photo{width:35px;height:35px}}
