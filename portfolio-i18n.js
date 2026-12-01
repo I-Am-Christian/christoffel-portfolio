@@ -124,10 +124,20 @@ function apply(locale){
  }
  document.documentElement.lang=locale;
  select.value=locale;
+ const label=document.getElementById("language-label");
+ if(label)label.textContent=({en:"Language",pt:"Idioma",es:"Idioma",fr:"Langue",de:"Sprache",pl:"Język",af:"Taal",zh:"语言"})[locale]||"Language";
+ select.setAttribute("aria-label",label?.textContent||"Website language");
+ document.title=locale==="en"?"Christoffel du Toit | English Tutor, Developer & Creator":
+   "Christoffel du Toit | "+({pt:"Professor de inglês",es:"Profesor de inglés",fr:"Professeur d'anglais",de:"Englischlehrer",pl:"Nauczyciel angielskiego",af:"Engelse tutor",zh:"英语教师"}[locale]||"English Tutor");
+ const params=new URLSearchParams(location.search);
+ if(locale==="en")params.delete("lang");else params.set("lang",locale);
+ const search=params.toString();
+ history.replaceState(history.state,"",location.pathname+(search?"?"+search:"")+location.hash);
  try{localStorage.setItem("portfolio-language",locale)}catch{}
 }
 select.addEventListener("change",()=>apply(select.value));
 let requested="en";
-try{requested=localStorage.getItem("portfolio-language")||navigator.language.slice(0,2)||"en"}catch{}
-if(requested==="zh"||requested==="af"||requested==="de"||requested==="pl"||requested==="fr"||requested==="es"||requested==="pt")apply(requested);
+try{requested=new URLSearchParams(location.search).get("lang")||localStorage.getItem("portfolio-language")||navigator.language.slice(0,2)||"en"}catch{}
+if(["en","pt","es","fr","de","pl","af","zh"].includes(requested))apply(requested);
+else apply("en");
 })();
