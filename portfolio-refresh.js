@@ -50,13 +50,15 @@ if("IntersectionObserver" in window&&nav){
 (() => {
  const header=document.querySelector(".site-header");
  if(!header)return;
- let previous=window.scrollY,scheduled=false;
+ let previous=window.scrollY,anchor=previous,scheduled=false;
  const update=()=>{
   const now=window.scrollY,delta=now-previous;
   const expanded=header.querySelector(".nav.open");
-  if(now<90 || expanded){header.classList.remove("header-hidden")}
-  else if(delta>5){header.classList.add("header-hidden")}
-  else if(delta< -5){header.classList.remove("header-hidden")}
+  if(now<90 || expanded){header.classList.remove("header-hidden");anchor=now}
+  else if(delta>0 && now-anchor>12){header.classList.add("header-hidden");anchor=now}
+  else if(delta<0 && anchor-now>12){header.classList.remove("header-hidden");anchor=now}
+  if(delta>0 && now<anchor)anchor=now;
+  if(delta<0 && now>anchor)anchor=now;
   header.classList.toggle("header-scrolled",now>20);
   previous=now;scheduled=false;
  };
