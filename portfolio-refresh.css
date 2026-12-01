@@ -134,3 +134,26 @@ p{margin-top:0}
 @media(max-width:800px){.site-header{padding:12px 20px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:100%;left:0;right:0;padding:16px 20px 20px;flex-direction:column;align-items:stretch;background:#f8f6f3;border-bottom:1px solid #e3dce7;box-shadow:0 20px 30px #24203c14}.nav.open{display:flex}.nav a{padding:12px 15px}.hero{grid-template-columns:1fr;min-height:0;padding-top:66px}.hero-visual{min-height:350px;order:-1}.portrait-shell img{width:300px;height:340px}.hero-copy{max-width:750px}.intro-section,.creative-wrap{grid-template-columns:1fr;gap:24px}.section{padding:72px 22px}.stats-inner{grid-template-columns:repeat(2,1fr);gap:17px}.stat-item:nth-child(2){border-right:0}.stat-item:nth-child(3){padding-left:0}.stat-item{padding:7px 20px}.career-grid{grid-template-columns:1fr}.contact-inner{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.section-head p:last-child{margin:0}.note-top{right:8%}.note-bottom{left:7%}}
 @media(max-width:600px){.section{padding:62px 19px}.hero{padding-top:34px;gap:17px}.hero-visual{min-height:310px}.portrait-shell{padding:8px}.portrait-shell img{width:220px;height:276px}.floating-note{font-size:10px;padding:10px 12px;max-width:175px}.note-top{right:0;top:8px}.note-bottom{left:0;bottom:2px}.hero-actions .button{flex:1}.hero-proof{gap:7px}.hero-proof span{font-size:11px}.teaching-grid,.project-grid,.skills-grid,.approach-grid{grid-template-columns:1fr}.service-card,.project-card,.skill-card,.approach-card{padding:23px}.project-card{min-height:260px}.feature-band{grid-template-columns:1fr;padding:24px}.feature-band .button{width:100%}.stats-inner{padding:20px 19px}.stat-item strong{font-size:25px}.stat-item span{font-size:12px}.timeline-row{grid-template-columns:1fr;gap:6px}.contact-actions{flex-direction:column}.contact-actions a{width:100%}.footer{padding:25px 19px}.brand span{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+
+/* A small tactile Preply profile note, inspired by a taped desk card. */
+.preply-sticky{position:relative;isolation:isolate;width:min(100%,342px);margin:30px 0 0 13px;padding:21px 21px 16px;border:1px solid #dfd1b8;border-radius:11px 13px 13px 12px;background:linear-gradient(155deg,#f8eedb,#ede1ca);box-shadow:0 12px 26px #32284320,0 2px 3px #46384b12;transform:rotate(-2deg);transition:transform .22s ease,box-shadow .22s ease}
+.preply-sticky:hover{transform:rotate(0deg) translateY(-3px);box-shadow:0 16px 34px #32284328}
+.preply-tape{position:absolute;top:-11px;left:41%;width:65px;height:22px;transform:rotate(3deg);background:#c7b4daac;box-shadow:0 1px 2px #38295422;backdrop-filter:blur(2px)}
+.preply-sticky-top{display:flex;align-items:center;gap:11px}
+.preply-sticky-top img{border-radius:8px;width:44px;height:44px;object-fit:cover;border:1px solid #d8c9ba}
+.preply-sticky-top>div{min-width:0;flex:1}
+.preply-sticky-top strong{display:block;font-size:15px;line-height:1.25;letter-spacing:-.025em;color:#3e3441}
+.preply-sticky-top>div span{display:block;font-size:11px;line-height:1.6;color:#776a6d;font-weight:600}
+.preply-sticky-spark{font-size:24px;color:#ad8a5d}
+.preply-sticky-quote{font:italic 16px/1.45 Georgia,serif;color:#564252;margin:18px 0 15px}
+.preply-sticky-highlight{display:flex;align-items:center;gap:10px;background:#dce9db;border-radius:10px;padding:10px 12px}
+.preply-sticky-star{display:grid;place-items:center;flex:none;width:31px;height:31px;border-radius:50%;background:#365f50;color:#f7f7ed;font-size:15px}
+.preply-sticky-highlight strong{display:block;color:#304b40;font-size:13px;line-height:1.25}
+.preply-sticky-highlight small{display:block;font-size:10px;color:#546d5f;margin-top:3px;line-height:1.4}
+.preply-sticky-link{display:flex;align-items:center;justify-content:space-between;gap:10px;color:white;background:#302a39;padding:12px 13px;margin-top:13px;border-radius:8px;font-size:13px;font-weight:800;line-height:1.25;transition:background .2s}
+.preply-sticky-link:hover,.preply-sticky-link:focus-visible{background:#5c4682}
+.preply-sticky-footnote{display:block;font-size:10px;font-weight:700;color:#6a6068;margin-top:11px}
+@media(max-width:800px){.preply-sticky{margin:25px 0 0 10px}}
+@media(max-width:600px){.preply-sticky{margin:25px auto 0;width:min(100% - 12px,340px);transform:rotate(-1deg)}.preply-sticky:hover{transform:rotate(0deg)}}
+@media(prefers-reduced-motion:reduce){.preply-sticky{transition:none}}
