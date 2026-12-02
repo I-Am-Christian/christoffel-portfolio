@@ -195,3 +195,73 @@ p{margin-top:0}
 }
 @media(max-width:420px){.hero-visual{min-height:236px}.portrait-shell{width:220px}.site-header{gap:7px}.brand{gap:6px}.nav{max-height:calc(100dvh - 70px);overflow:auto}}
 @media(prefers-reduced-motion:reduce){.site-header{transition:none}}
+
+
+/* December hero refresh — larger editorial portrait and readable slate/sage palette. */
+:root{--ink:#26353b;--paper:#f7f7f3;--deep:#26353b;--primary:#4f806a;--line:#e2e7e3}
+.site-header{background:rgba(247,247,243,.96);border-bottom-color:#dce3de}
+.nav a{color:#46565c}
+.nav a:hover,.nav a.active{background:#e3ede6;color:#254a3a}
+.nav a.nav-cta{background:#273f39;color:#fff}
+.nav a.nav-cta:hover{background:#3d6353;color:#fff}
+.brand small{color:#61736a}
+.language-picker select{border-color:#d5e2d9;background:#fff;color:#2e4740}
+.hero{max-width:1320px;grid-template-columns:minmax(0,1.1fr) minmax(420px,.9fr);gap:clamp(35px,5vw,95px);min-height:min(830px,calc(100svh - 76px));padding-top:clamp(56px,8vh,105px);padding-bottom:80px}
+.hero-copy{max-width:720px}
+.hero .eyebrow{color:#4d8068;margin-bottom:22px}
+.hero h1{max-width:770px;font-size:clamp(53px,5.15vw,79px);line-height:1.06;letter-spacing:-.073em;margin-bottom:26px}
+.hero h1 em{color:#4b8068}
+.hero-lead{color:#516166;max-width:600px;font-size:clamp(17px,1.65vw,20px);line-height:1.75}
+.hero-actions{margin-top:32px}
+.hero-actions .button{min-height:52px}
+.button-primary{background:#3e6957;color:#fff;box-shadow:0 12px 26px #34594425}
+.button-primary:hover{background:#2e5143}
+.button-outline{color:#344d46;border-color:#d8e3db;background:#fff}
+.button-outline:hover{background:#eaf3ec}
+.hero-proof span{background:#fff;color:#3d5c4c;border-color:#dce7dd}
+.hero-visual{min-width:0;width:100%;max-width:580px;min-height:570px;justify-self:end;align-items:center;justify-content:center}
+.hero-halo{inset:-1% -5%;border-radius:42px;background:radial-gradient(ellipse at 50% 60%,#d8e6dc 0 27%,#e9efe9 45%,transparent 73%);filter:blur(7px)}
+.portrait-shell{width:min(100%,530px);aspect-ratio:1/1;border-radius:34px;padding:10px;border:1px solid #dce6de;background:#fff;transform:rotate(1deg);box-shadow:0 32px 65px #2d473c24,0 5px 18px #27372f0e;overflow:hidden}
+.portrait-shell img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;object-position:center 35%;border-radius:25px;image-rendering:auto;transform:scale(1.01);transition:transform .4s ease}
+.portrait-shell:hover img{transform:scale(1.045)}
+.section-kicker,.eyebrow{color:#4e8069}
+.service-card,.project-card,.approach-card,.skill-card{border-color:#dfe7df}
+.service-tag,.chips span{background:#eaf2eb;color:#3b6650}
+.feature-band,.project-card.featured,.contact-area{background:#263e38;border-color:#263e38}
+.contact-area .section-kicker{color:#b5d9c3}
+.contact-actions .button-primary{background:#b8dbc7;color:#203c31}
+.preply-sticky-link{background:#283d36}
+.preply-sticky-link:hover{background:#47725e}
+@media(max-width:1070px){
+ .hero{grid-template-columns:minmax(0,1fr) minmax(330px,.84fr);gap:25px;min-height:610px}
+ .hero h1{font-size:clamp(49px,5.6vw,67px)}
+ .hero-visual{min-height:470px}
+ .portrait-shell{width:min(100%,430px)}
+}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;gap:18px;min-height:0;max-width:720px;padding-top:42px}
+ .hero-visual{order:-1;min-height:370px;max-width:390px;justify-self:center}
+ .portrait-shell{width:min(100%,370px)}
+ .hero-copy{max-width:700px}
+ .hero h1{font-size:clamp(47px,8.1vw,69px)}
+}
+@media(max-width:600px){
+ .hero{padding-top:26px;padding-bottom:68px;text-align:center}
+ .hero-visual{min-height:310px;max-width:340px}
+ .portrait-shell{width:min(82vw,315px);padding:7px;border-radius:25px;transform:rotate(.7deg)}
+ .portrait-shell img{border-radius:19px}
+ .hero h1{font-size:clamp(43px,10.3vw,61px);margin:10px auto 20px}
+ .hero-lead{max-width:520px;font-size:16px;line-height:1.72}
+ .hero-copy .eyebrow{font-size:10px;letter-spacing:.12em}
+ .hero-actions{justify-content:center}
+ .hero-actions .button{flex:1;min-width:160px}
+ .hero-proof{justify-content:center;gap:8px}
+ .hero-proof span{font-size:11px}
+}
+@media(max-width:380px){
+ .hero-visual{min-height:260px}
+ .portrait-shell{width:min(77vw,280px)}
+ .hero h1{font-size:clamp(38px,10vw,49px)}
+ .hero-actions .button{width:100%;flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){.portrait-shell img{transition:none}}
