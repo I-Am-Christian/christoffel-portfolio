@@ -265,3 +265,17 @@ p{margin-top:0}
  .hero-actions .button{width:100%;flex-basis:100%}
 }
 @media(prefers-reduced-motion:reduce){.portrait-shell img{transition:none}}
+
+
+/* Linktree profile badge under the portrait */
+.hero-visual{flex-direction:column;gap:0;overflow:visible}
+.hero-halo{pointer-events:none}
+.hero-linktree{position:relative;z-index:2;display:flex;align-items:center;gap:12px;max-width:min(100%,355px);width:100%;margin-top:-28px;padding:13px 16px;border:1px solid #d7e5db;border-radius:15px;background:#ffffffed;color:#2d473d;box-shadow:0 14px 34px #233d3425;transition:transform .2s ease,box-shadow .2s ease;backdrop-filter:blur(14px)}
+.hero-linktree:hover{transform:translateY(-3px);box-shadow:0 18px 40px #233d3433}
+.hero-linktree-icon{display:grid;place-items:center;width:38px;height:38px;flex:none;border-radius:10px;background:#d6eddb;font-size:23px;color:#386746}
+.hero-linktree span:nth-child(2){flex:1;min-width:0}
+.hero-linktree strong{display:block;font-size:14px;line-height:1.4}
+.hero-linktree small{display:block;font-size:11px;color:#698073;font-weight:600}
+@media(max-width:800px){.hero-linktree{max-width:min(100%,335px);margin-top:-22px}.hero-visual{min-height:420px}}
+@media(max-width:600px){.hero-linktree{max-width:min(90vw,295px);padding:10px 12px;margin-top:-18px}.hero-linktree-icon{width:33px;height:33px;font-size:19px}.hero-visual{min-height:340px}}
+@media(max-width:380px){.hero-visual{min-height:290px}.hero-linktree{max-width:88vw}}
