@@ -21,7 +21,7 @@ Public links:
 - GitHub: https://github.com/I-Am-Christian
 
 ## December 2026 portfolio update
-- Little Universe (Pty) Ltd — South African company, CIPC registration 2026/915095/07 (16 November 2026).
+- Little Universe (Pty) Ltd — South African company, company ID K2026915095, CIPC registration 2026/915095/07 (16 November 2026).
 - Featured project summaries reflect recent development of HelloEarth, Linguistico, MECHAGEDDON, Foley, TaxesBaby and Warp Coin. Private prototypes are clearly marked; no private source code or user records are linked.
 - Tutoring figures are dated snapshots, not live counters.
 
