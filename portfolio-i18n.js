@@ -8,6 +8,7 @@ const fields={
  navProjects:".nav a:nth-child(4)",navCareer:".nav a:nth-child(5)",navContact:".nav a:nth-child(6)",
  heroIntro:".hero .eyebrow",heroTitle:".hero h1",heroBody:".hero-lead",
  heroButton:".hero-actions a:first-child",heroProjects:".hero-actions a:nth-child(2)",
+ businessKicker:".business-kicker",businessDescription:".business-description",businessLink:".business-link",
  aboutTitle:"#about h2",teachingTitle:"#tutoring .section-head h2",teachingDesc:"#tutoring .section-head>p",
  methodTitle:"#approach h2",projectsTitle:"#work .section-head h2",
  skillsTitle:"#skills h2",careerTitle:"#experience h2",creativeTitle:"#creative h2",contactTitle:"#contact h2",
@@ -109,6 +110,9 @@ zh:{
  step1:"了解学生",step2:"制定学习计划",step3:"积极练习",step4:"复习与进步"
 }
 };
+for(const [locale, values] of Object.entries({"pt":["Minha empresa · África do Sul","Uma empresa independente de software e produtos digitais que cria ferramentas práticas para educadores, criadores e tarefas do dia a dia. Fundada para unir aprendizagem, tecnologia e desenvolvimento criativo.","Explore meu trabalho ↓"],"es":["Mi empresa · Sudáfrica","Una empresa independiente de software y productos digitales que crea herramientas prácticas para educadores, creadores y tareas cotidianas. La fundé para unir el aprendizaje, la tecnología y el desarrollo creativo.","Explora mi trabajo ↓"],"fr":["Mon entreprise · Afrique du Sud","Une entreprise indépendante de logiciels et de produits numériques qui crée des outils pratiques pour les enseignants, les créateurs et les tâches quotidiennes. Je l’ai fondée pour réunir apprentissage, technologie et création.","Découvrir mes projets ↓"],"de":["Mein Unternehmen · Südafrika","Ein unabhängiges Software- und Digitalproduktunternehmen, das praktische Werkzeuge für Lehrkräfte, Kreative und den Alltag entwickelt. Ich habe es gegründet, um Lernen, Technologie und kreative Entwicklung zu verbinden.","Meine Projekte entdecken ↓"],"pl":["Moja firma · Republika Południowej Afryki","Niezależna firma tworząca oprogramowanie i produkty cyfrowe, w tym praktyczne narzędzia dla nauczycieli, twórców i codziennych zadań. Założyłem ją, aby połączyć naukę, technologię i kreatywny rozwój.","Zobacz moje projekty ↓"],"af":["My maatskappy · Suid-Afrika","’n Onafhanklike sagteware- en digitaleprodukmaatskappy wat praktiese hulpmiddels vir opvoeders, skeppers en alledaagse take ontwikkel. Ek het dit gestig om leer, tegnologie en kreatiewe ontwikkeling bymekaar te bring.","Verken my werk ↓"],"zh":["我的公司 · 南非","一家独立的软件与数字产品公司，为教师、创作者和日常工作打造实用工具。我创立这家公司，希望将学习、技术与创意开发结合起来。","浏览我的项目 ↓"]})){
+ Object.assign(dictionaries[locale],{businessKicker:values[0],businessDescription:values[1],businessLink:values[2]});
+}
 function apply(locale){
  const dict=dictionaries[locale]||{};
  for(const [key,node] of Object.entries(nodes)){
